@@ -21,4 +21,8 @@
   
 </div>
 
+## My 2026 GitHub Wrapped
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=leticiafonsecaa&theme=0
+)](https://git-wrapeed.com/profiles/leticiafonsecaa)
+
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9400D3&height=120&section=footer"/>
